@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/SDibyani/DSA/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/SDibyani/DSA/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SDibyani/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0033-search-in-rotated-sorted-array](https://github.com/SDibyani/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0045-jump-game-ii](https://github.com/SDibyani/DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/SDibyani/DSA/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/SDibyani/DSA/tree/master/0056-merge-intervals) |
@@ -304,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/SDibyani/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/SDibyani/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/SDibyani/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [1201-ugly-number-iii](https://github.com/SDibyani/DSA/tree/master/1201-ugly-number-iii) |
